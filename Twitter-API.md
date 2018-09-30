@@ -1,5 +1,5 @@
 ### Twitter API Login Function for PHP
-public function twitterLogin(){
+`public function twitterLogin(){`
 	try{
 		$connection = new TwitterOAuth(CONSUMER_KEY, CONSUMER_SECRET);
 			
