@@ -1,5 +1,6 @@
 ### Twitter API Login Function for PHP
-<pre>public function twitterLogin(){</pre>
+<pre>
+public function twitterLogin(){
 	try{
 		$connection = new TwitterOAuth(CONSUMER_KEY, CONSUMER_SECRET);
 			
@@ -19,6 +20,7 @@
 		`die($e->getMessage());
 	}
 }
+</pre>
 ### Twitter API Login Callback Function for PHP
 `public function twitterLoginCallback(Request $request){`
 	`if($request->has('oauth_token')){`
