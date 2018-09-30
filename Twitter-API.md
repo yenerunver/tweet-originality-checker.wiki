@@ -1,24 +1,24 @@
 ### Twitter API Login Function for PHP
-`public function twitterLogin(){`
-	`try{`
-		`$connection = new TwitterOAuth(CONSUMER_KEY, CONSUMER_SECRET);`
+public function twitterLogin(){
+	try{
+		$connection = new TwitterOAuth(CONSUMER_KEY, CONSUMER_SECRET);
 			
-		`$request_token = $connection->oauth('oauth/request_token', array('oauth_callback' => "CALLBACK_URL"));`
+		$request_token = $connection->oauth('oauth/request_token', array('oauth_callback' => "CALLBACK_URL"));
 			
-		`if($connection->getLastHttpCode() == 200){				`
-			`$url = $connection->url('oauth/authorize', array('oauth_token' => $request_token['oauth_token']));`
+		if($connection->getLastHttpCode() == 200){
+			$url = $connection->url('oauth/authorize', array('oauth_token' => $request_token['oauth_token']));
 				
-			`$twitter_url = $connection->url("oauth/authorize", ["oauth_token" => $request_token['oauth_token']]);`
+			$twitter_url = $connection->url("oauth/authorize", ["oauth_token" => $request_token['oauth_token']]);
 			
-			`return redirect()->to($twitter_url);`
-		`}`
+			return redirect()->to($twitter_url);
+		}
 			
-		`else`
-			`die('Connection error!');`
-	`}catch(TwitterOAuthException $e){`
-		`die($e->getMessage());`
-	`}`
-`}`
+		else
+			die('Connection error!');
+	}catch(TwitterOAuthException $e){
+		`die($e->getMessage());
+	}
+}
 ### Twitter API Login Callback Function for PHP
 `public function twitterLoginCallback(Request $request){`
 	`if($request->has('oauth_token')){`
