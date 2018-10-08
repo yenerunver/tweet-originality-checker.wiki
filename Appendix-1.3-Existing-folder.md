@@ -1,4 +1,4 @@
-To create a local repository and upload it into this project in Git, you should run this code in terminal:<br>
+To create a local repository and upload it into this project in Git, you should run this code in terminal:
 
 ```
 cd existing_folder
