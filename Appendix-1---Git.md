@@ -1,6 +1,8 @@
 ### Git global setup
-<code>git config --global user.name "YOUR NAME"<br>
-git config --global user.email "youremail@example.com"</code>
+<code>
+<p>git config --global user.name "YOUR NAME"</p>
+<p>git config --global user.email "youremail@example.com"</p>
+</code>
 
 ### Create a new repository
 git clone https://github.com/yenerunver/swe573.git<br>
