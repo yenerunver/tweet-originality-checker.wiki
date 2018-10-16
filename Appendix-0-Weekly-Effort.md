@@ -80,4 +80,22 @@
 <td>6.0 hrs</td>
 <td>8.5 hrs</td>
 </tr>
+<tr>
+<th colspan="4"></th>
+</tr>
+<tr>
+<th colspan="4">Week 4 (16 Oct - 23 Oct)</th>
+</tr>
+<tr>
+<th>Task</th>
+<th>Category</th>
+<th>Estimated</th>
+<th>Completed in</th>
+</tr>
+<tr>
+<td>Learn Django</td>
+<td>Preparatory</td>
+<td>3.0 hrs</td>
+<td>3.0 hrs</td>
+</tr>
 </table>
