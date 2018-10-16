@@ -15,6 +15,18 @@
 <td>0.5 hrs</td>
 </tr>
 <tr>
+<td>Study on Git</td>
+<td>Research</td>
+<td>2.0 hrs</td>
+<td>1.5 hrs</td>
+</tr>
+<tr>
+<td>Study on Twitter API</td>
+<td>Research</td>
+<td>1.0 hrs</td>
+<td>1.5 hrs</td>
+</tr>
+<tr>
 <th colspan="4"></th>
 </tr>
 <tr>
