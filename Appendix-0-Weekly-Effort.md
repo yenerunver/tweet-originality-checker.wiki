@@ -1,6 +1,6 @@
 <table>
 <tr>
-<th colspan="4">Week 1</th>
+<th colspan="4">Week 1 (25 Sep - 02 Oct)</th>
 </tr>
 <tr>
 <th>Task</th>
@@ -18,7 +18,7 @@
 <th colspan="4"></th>
 </tr>
 <tr>
-<th colspan="4">Week 2</th>
+<th colspan="4">Week 2 (02 Oct - 09 Oct)</th>
 </tr>
 <tr>
 <th>Task</th>
@@ -36,7 +36,7 @@
 <th colspan="4"></th>
 </tr>
 <tr>
-<th colspan="4">Week 3</th>
+<th colspan="4">Week 3 (09 Oct - 16 Oct)</th>
 </tr>
 <tr>
 <th>Task</th>
@@ -45,9 +45,15 @@
 <th>Completed</th>
 </tr>
 <tr>
-<td>Create a Git repo</td>
-<td>Research</td>
-<td>0.5 hrs</td>
-<td>0.5 hrs</td>
+<td>Create simple mockups</td>
+<td>Design</td>
+<td>3.0 hrs</td>
+<td>2.5 hrs</td>
+</tr>
+<tr>
+<td>Analyze Requirements</td>
+<td>Design</td>
+<td>6.0 hrs</td>
+<td>8.5 hrs</td>
 </tr>
 </table>
