@@ -96,6 +96,6 @@
 <td>Learn Django</td>
 <td>Preparatory</td>
 <td>3.0 hrs</td>
-<td>3.0 hrs</td>
+<td></td>
 </tr>
 </table>
