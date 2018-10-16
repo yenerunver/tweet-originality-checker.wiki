@@ -3,7 +3,7 @@
 This is the wiki page of the project Tweet Originality Checker which is an online tool based on Twitter API designed as a term project for SWE 573 class of Boğaziçi University.
 
 ### Table of Contents
-[Appendix 1 - Git]()<br/>
+[Appendix 1 - Git](Appendix-1-Git)<br/>
 [Appendix 2 - Twitter API]()<br/>
 [1. Project-Description](1---Project-Description)
 [2. Requirements Analysis](2---Requirements-Analysis)
