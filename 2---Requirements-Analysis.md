@@ -1,1 +1,1 @@
-asd
+1. A user must enter the system via Twitter Login.
