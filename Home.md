@@ -1,1 +1,9 @@
-This wiki page is for researching purposes regarding the course **SWE 573** offered in Boğaziçi University for the semester Fall 2018!
+# Tweet Originality Checker
+
+This is the wiki page of the project Tweet Originality Checker which is an online tool based on Twitter API designed as a term project for SWE 573 class of Boğaziçi University.
+
+### Table of Contents
+Appendix 1 - Git
+Appendix 2 - Twitter API
+1. Project Description
+2. Requirements Analysis
