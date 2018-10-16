@@ -6,7 +6,7 @@
 <th>Task</th>
 <th>Category</th>
 <th>Estimated</th>
-<th>Completed</th>
+<th>Completed in</th>
 </tr>
 <tr>
 <td>Create a Git repo</td>
@@ -36,13 +36,19 @@
 <th>Task</th>
 <th>Category</th>
 <th>Estimated</th>
-<th>Completed</th>
+<th>Completed in</th>
 </tr>
 <tr>
-<td>Create a Git repo</td>
+<td>Learn Django</td>
+<td>Preparatory</td>
+<td>2.0 hrs</td>
+<td>2.0 hrs</td>
+</tr>
+<tr>
+<td>Study on Twitter API in Python</td>
 <td>Research</td>
-<td>0.5 hrs</td>
-<td>0.5 hrs</td>
+<td>1.0 hrs</td>
+<td>1.0 hrs</td>
 </tr>
 <tr>
 <th colspan="4"></th>
@@ -54,7 +60,13 @@
 <th>Task</th>
 <th>Category</th>
 <th>Estimated</th>
-<th>Completed</th>
+<th>Completed in</th>
+</tr>
+<tr>
+<td>Learn Django</td>
+<td>Preparatory</td>
+<td>2.0 hrs</td>
+<td>2.0 hrs</td>
 </tr>
 <tr>
 <td>Create simple mockups</td>
