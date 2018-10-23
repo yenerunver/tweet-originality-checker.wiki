@@ -21,4 +21,5 @@
 ### Week 4 (16 Oct - 23 Oct)
 | Task | Category | Estimated | Completed in |
 | --- | --- | --- | --- |
-| Learn Django | Preparatory | 3.0 hrs | |
+| Learn Flask | Preparatory | 4.0 hrs | 3.0 hrs |
+| Build a sample project | Coding | 2.0 hrs | 2.5 hrs |
