@@ -23,3 +23,4 @@
 | --- | --- | --- | --- |
 | Learn Flask | Preparatory | 4.0 hrs | 3.0 hrs |
 | Build a sample project | Coding | 2.0 hrs | 2.5 hrs |
+| Find a sample template | Design | 2.0 hrs | 1.5 hrs |
