@@ -24,3 +24,18 @@
 | Learn Flask | Preparatory | 4.0 hrs | 3.0 hrs |
 | Build a sample project | Coding | 2.0 hrs | 2.5 hrs |
 | Find a sample template | Design | 2.0 hrs | 1.5 hrs |
+
+### Week 5 (23 Oct - 30 Oct)
+| Task | Category | Estimated | Completed in |
+| --- | --- | --- | --- |
+| Build a Flask project on Apache | Coding | 1.0 hrs | 3.0 hrs |
+| Find a sample template | Design | 2.0 hrs | 1.0 hrs |
+
+### Week 6 (30 Oct - 06 Nov)
+| Task | Category | Estimated | Completed in |
+| --- | --- | --- | --- |
+| Build a Flask project on Apache | Coding | 1.0 hrs | 2.0 hrs |
+| Find a sample template | Design | 1.0 hrs | 1.0 hrs |
+| Connect the sample project to Twitter API | Coding | 2.0 hrs | 1.0 hrs |
+| Find Word2Vec algorithm | Preparatory | 2.0 hrs | 2.0 hrs |
+| Find Turkish Word2Vec dataset | Preparatory | 3.0 hrs | 4.0 hrs |
