@@ -39,3 +39,10 @@
 | Connect the sample project to Twitter API | Coding | 2.0 hrs | 1.0 hrs |
 | Find Word2Vec algorithm | Preparatory | 2.0 hrs | 2.0 hrs |
 | Find Turkish Word2Vec dataset | Preparatory | 3.0 hrs | 4.0 hrs |
+
+### Week 7 (06 Nov - 13 Nov)
+| Task | Category | Estimated | Completed in |
+| --- | --- | --- | --- |
+| Work on Flask project | Coding | 4.0 hrs | 6.0 hrs |
+| Twitter API integration | Coding | 2.0 hrs | 3.0 hrs |
+| Find Turkish Doc2Vec dataset | Preparatory | 1.0 hrs | 4.0 hrs |
