@@ -7,3 +7,4 @@ This is the wiki page of the project Tweet Originality Checker which is an onlin
 [Appendix 2 - Twitter API](Appendix-2-Twitter-API)<br/>
 1. [Project-Description](1---Project-Description)
 1. [Requirements Analysis](2---Requirements-Analysis)
+1. [Diagrams](3---Diagrams)
