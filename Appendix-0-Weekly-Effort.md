@@ -63,5 +63,5 @@
 ### Week 10 (27 Nov - 04 Dec)
 | Task | Category | Estimated | Completed in |
 | --- | --- | --- | --- |
-| Work on Flask project | Coding | 4.0 hrs | 6.0 hrs |
+| Work on Flask project | Coding | 4.0 hrs | 10.0 hrs |
 | Create Doc2Vec corpus | Preparatory | 3.0 hrs | - |
