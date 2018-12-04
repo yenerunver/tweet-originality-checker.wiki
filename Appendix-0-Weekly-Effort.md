@@ -46,3 +46,22 @@
 | Work on Flask project | Coding | 4.0 hrs | 6.0 hrs |
 | Twitter API integration | Coding | 2.0 hrs | 3.0 hrs |
 | Find Turkish Doc2Vec dataset | Preparatory | 1.0 hrs | 4.0 hrs |
+
+### Week 8 (13 Nov - 20 Nov)
+| Task | Category | Estimated | Completed in |
+| --- | --- | --- | --- |
+| Work on Flask project | Coding | 4.0 hrs | 3.0 hrs |
+| Twitter API integration | Coding | 3.0 hrs | 6.0 hrs |
+| Create Doc2Vec corpus | Preparatory | 3.0 hrs | - |
+
+### Week 9 (20 Nov - 27 Nov)
+| Task | Category | Estimated | Completed in |
+| --- | --- | --- | --- |
+| Work on Flask project | Coding | 4.0 hrs | - |
+| Create Doc2Vec corpus | Preparatory | 3.0 hrs | - |
+
+### Week 10 (27 Nov - 04 Dec)
+| Task | Category | Estimated | Completed in |
+| --- | --- | --- | --- |
+| Work on Flask project | Coding | 4.0 hrs | 6.0 hrs |
+| Create Doc2Vec corpus | Preparatory | 3.0 hrs | - |
