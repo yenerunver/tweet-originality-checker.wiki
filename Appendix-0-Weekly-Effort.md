@@ -66,14 +66,21 @@
 | Work on Flask project | Coding | 4.0 hrs | 10.0 hrs |
 | Create Doc2Vec corpus | Preparatory | 3.0 hrs | - |
 
-### Week 11 (04 Dec - 13 Dec)
+### Week 11 (04 Dec - 11 Dec)
 | Task | Category | Estimated | Completed in |
 | --- | --- | --- | --- |
 | Work on Flask project | Coding | 4.0 hrs | 1.0 hrs |
 | Create Doc2Vec corpus | Preparatory | 3.0 hrs | - |
 
-### Week 12 (13 Dec - 20 Dec)
+### Week 12 (11 Dec - 18 Dec)
 | Task | Category | Estimated | Completed in |
 | --- | --- | --- | --- |
 | Study on final exam | Preparatory | 6.0 hrs | 8.0 hrs |
-| Create Doc2Vec corpus | Preparatory | 3.0 hrs | - |
+| Generate unit tests | Testing | 3.0 hrs | 3.0 hrs |
+
+
+### Week 13 (18 Dec - 25 Dec)
+| Task | Category | Estimated | Completed in |
+| --- | --- | --- | --- |
+| Create Doc2Vec corpus | Coding | 6.0 hrs | 8.0 hrs |
+| Final deployment | Coding | 6.0 hrs | 5.0 hrs |
